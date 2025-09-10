@@ -1,0 +1,35 @@
+*{
+margin: 0%;
+padding: 0%;
+
+
+
+}
+
+.header{
+
+  
+    font-size: 30px;
+    border-bottom: 2px solid black;
+    text-align: center;
+}
+.header1{
+    text-align: center;
+}
+
+.header a:visited{
+    color: black;
+    border-bottom: 0% solid;
+}
+
+body { 
+background-image: url(bmw-e30-m3-redux-09.jpg);
+}
+
+img{
+width: 100%;
+height: auto;
+
+}
+
+
