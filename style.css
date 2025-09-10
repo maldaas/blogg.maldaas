@@ -18,7 +18,7 @@ padding: 0%;
 }
 
 .header a:visited{
-    color: black;
+    color: rgb(0, 0, 0);
     border-bottom: 0% solid;
 }
 
@@ -29,6 +29,17 @@ background-image: url(bmw-e30-m3-redux-09.jpg);
 img{
 width: 100%;
 height: auto;
+
+
+
+}
+.text{
+background-color: black;
+color: white;
+width: 50%;
+margin-top: 30px;
+padding: 10px;
+grid-template-columns: 1fr, 3fr, 7fr;
 
 }
 
